@@ -1,0 +1,63 @@
+{
+  "name": "@YOUR_ORG/rgr-lab",
+  "version": "0.1.0",
+  "description": "Design system lab — token exploration, reference components, Figma integration",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    },
+    "./tokens.css": "./src/tokens/generated/variables.css"
+  },
+  "files": [
+    "dist",
+    "src/tokens/generated/variables.css"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "scripts": {
+    "dev": "storybook dev -p 6006",
+    "build": "vite build",
+    "build:storybook": "storybook build",
+    "tokens:sync": "node --import tsx/esm scripts/sync-tokens.ts",
+    "tokens:build": "node --import tsx/esm scripts/build-tokens.ts",
+    "tokens:all": "pnpm tokens:sync && pnpm tokens:build",
+    "generate": "node --import tsx/esm scripts/new-component.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@bundled-es-modules/glob",
+      "esbuild",
+      "style-dictionary"
+    ]
+  },
+  "devDependencies": {
+    "@storybook/addon-essentials": "^8.4.7",
+    "@storybook/blocks": "^8.4.7",
+    "@storybook/react-vite": "^8.4.7",
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "dotenv": "^16.4.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "style-dictionary": "^4.3.0",
+    "storybook": "^8.4.7",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "vite-plugin-dts": "^4.3.0"
+  }
+}

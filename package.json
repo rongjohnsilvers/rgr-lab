@@ -18,6 +18,10 @@
     "dist",
     "src/tokens/generated/variables.css"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rongjohnsilvers/rgr-lab.git"
+  },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
   },

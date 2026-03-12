@@ -1,0 +1,508 @@
+{
+  "typography": {
+    "family": {
+      "sans": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-family-sans)"
+          }
+        },
+        "$type": "text",
+        "$value": "Red Hat Text"
+      },
+      "serif": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-family-serif)"
+          }
+        },
+        "$type": "text",
+        "$value": "Red Hat Display"
+      },
+      "mono": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-family-mono)"
+          }
+        },
+        "$type": "text",
+        "$value": "Red Hat Mono"
+      }
+    },
+    "weight": {
+      "light-italic": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-light-italic)"
+          }
+        },
+        "$type": "text",
+        "$value": "Light Italic"
+      },
+      "regular-italic": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-regular-italic)"
+          }
+        },
+        "$type": "text",
+        "$value": "Italic"
+      },
+      "bold-italic": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-bold-italic)"
+          }
+        },
+        "$type": "text",
+        "$value": "Bold Italic"
+      },
+      "thin-italic": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-thin-italic)"
+          }
+        },
+        "$type": "text",
+        "$value": "Thin Italic"
+      },
+      "extra-light-italic": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-extralight-italic)"
+          }
+        },
+        "$type": "text",
+        "$value": "Extra Light Italic"
+      },
+      "medium-italic": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-medium-italic)"
+          }
+        },
+        "$type": "text",
+        "$value": "Medium Italic"
+      },
+      "semibold-italic": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-semibold-italic)"
+          }
+        },
+        "$type": "text",
+        "$value": "Semi Bold Italic"
+      },
+      "extra-bold-italic": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-extra-bold-italic)"
+          }
+        },
+        "$type": "text",
+        "$value": "Extra Bold Italic"
+      },
+      "black-italic": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-black-italic)"
+          }
+        },
+        "$type": "text",
+        "$value": "Black Italic"
+      },
+      "thin": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-thin)"
+          }
+        },
+        "$type": "number",
+        "$value": 100
+      },
+      "extra-light": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-extra-light)"
+          }
+        },
+        "$type": "number",
+        "$value": 200
+      },
+      "light": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-light)"
+          }
+        },
+        "$type": "number",
+        "$value": 300
+      },
+      "regular": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-regular)"
+          }
+        },
+        "$type": "number",
+        "$value": 400
+      },
+      "medium": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-medium)"
+          }
+        },
+        "$type": "number",
+        "$value": 500
+      },
+      "semibold": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-semibold)"
+          }
+        },
+        "$type": "number",
+        "$value": 600
+      },
+      "bold": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-bold)"
+          }
+        },
+        "$type": "number",
+        "$value": 700
+      },
+      "extra-bold": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-extra-bold)"
+          }
+        },
+        "$type": "number",
+        "$value": 800
+      },
+      "black": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-weight-black)"
+          }
+        },
+        "$type": "number",
+        "$value": 900
+      }
+    },
+    "scale": {
+      "10": {
+        "$extensions": {
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-scale-10)"
+          }
+        },
+        "$type": "number",
+        "$value": 72
+      },
+      "09": {
+        "$extensions": {
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-scale-09)"
+          }
+        },
+        "$type": "number",
+        "$value": 64
+      },
+      "08": {
+        "$extensions": {
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-scale-08)"
+          }
+        },
+        "$type": "number",
+        "$value": 48
+      },
+      "07": {
+        "$extensions": {
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-scale-07)"
+          }
+        },
+        "$type": "number",
+        "$value": 40
+      },
+      "06": {
+        "$extensions": {
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-scale-06)"
+          }
+        },
+        "$type": "number",
+        "$value": 32
+      },
+      "05": {
+        "$extensions": {
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-scale-05)"
+          }
+        },
+        "$type": "number",
+        "$value": 24
+      },
+      "04": {
+        "$extensions": {
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-scale-04)"
+          }
+        },
+        "$type": "number",
+        "$value": 20
+      },
+      "03": {
+        "$extensions": {
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-scale-03)"
+          }
+        },
+        "$type": "number",
+        "$value": 16
+      },
+      "02": {
+        "$extensions": {
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-scale-02)"
+          }
+        },
+        "$type": "number",
+        "$value": 14
+      },
+      "01": {
+        "$extensions": {
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-typography-scale-01)"
+          }
+        },
+        "$type": "number",
+        "$value": 12
+      }
+    },
+    "line-height": {
+      "none": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false
+        },
+        "$type": "number",
+        "$value": 100,
+        "$description": "100% — tight, single-line display headings"
+      },
+      "tight": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false
+        },
+        "$type": "number",
+        "$value": 120,
+        "$description": "120% — headings and short labels"
+      },
+      "snug": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false
+        },
+        "$type": "number",
+        "$value": 140,
+        "$description": "140% — subheadings, UI text"
+      },
+      "normal": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false
+        },
+        "$type": "number",
+        "$value": 150,
+        "$description": "150% — body text, readable paragraphs"
+      },
+      "relaxed": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false
+        },
+        "$type": "number",
+        "$value": 160,
+        "$description": "160% — longform reading, accessibility"
+      },
+      "loose": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false
+        },
+        "$type": "number",
+        "$value": 175,
+        "$description": "175% — expanded reading with maximum legibility"
+      }
+    },
+    "letter-spacing": {
+      "tight": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false
+        },
+        "$type": "number",
+        "$value": -0.4,
+        "$description": "-0.4px — tight tracking for large headings"
+      },
+      "normal": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false
+        },
+        "$type": "number",
+        "$value": 0,
+        "$description": "0px — default tracking"
+      },
+      "wide": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false
+        },
+        "$type": "number",
+        "$value": 0.4,
+        "$description": "0.4px — wide tracking for labels, caps"
+      },
+      "wider": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false
+        },
+        "$type": "number",
+        "$value": 0.8,
+        "$description": "0.8px — all-caps, overline, badge text"
+      },
+      "widest": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false
+        },
+        "$type": "number",
+        "$value": 1.6,
+        "$description": "1.6px — decorative display, marketing caps"
+      }
+    }
+  }
+}

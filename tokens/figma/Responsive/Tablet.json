@@ -1,0 +1,50 @@
+{
+  "responsive": {
+    "device": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "ALL_SCOPES"
+        ],
+        "com.figma.hiddenFromPublishing": false,
+        "com.figma.codeSyntax": {
+          "Web": "var(--sds-responsive-device)"
+        }
+      },
+      "$type": "text",
+      "$value": "tablet"
+    },
+    "device-width": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ],
+        "com.figma.hiddenFromPublishing": false,
+        "com.figma.codeSyntax": {
+          "Web": "var(--sds-responsive-device-width)"
+        }
+      },
+      "$type": "number",
+      "$value": 768
+    },
+    "root-font-size": {
+      "$extensions": {
+        "com.figma.hiddenFromPublishing": false,
+        "com.figma.codeSyntax": {
+          "Web": "var(--sds-responsive-root-font-size)"
+        }
+      },
+      "$type": "number",
+      "$value": "{typography.scale.03}"
+    },
+    "scale": {
+      "$extensions": {
+        "com.figma.hiddenFromPublishing": false,
+        "com.figma.codeSyntax": {
+          "Web": "var(--sds-responsive-scale)"
+        }
+      },
+      "$type": "number",
+      "$value": 1
+    }
+  }
+}

@@ -12,44 +12,44 @@ export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElemen
 
 const sizeStyles: Record<ButtonSize, React.CSSProperties> = {
   sm: {
-    padding: '0 var(--rgr-spacing-3, 12px)',
+    padding: '0 var(--rgr-size-space-300)',
     height: '32px',
-    fontSize: 'var(--rgr-font-size-sm, 13px)',
-    borderRadius: 'var(--rgr-border-radius-sm, 6px)',
+    fontSize: 'var(--rgr-typography-scale-01)',
+    borderRadius: 'var(--rgr-size-radius-100)',
   },
   md: {
-    padding: '0 var(--rgr-spacing-4, 16px)',
+    padding: '0 var(--rgr-size-space-400)',
     height: '40px',
-    fontSize: 'var(--rgr-font-size-base, 14px)',
-    borderRadius: 'var(--rgr-border-radius-md, 8px)',
+    fontSize: 'var(--rgr-typography-scale-02)',
+    borderRadius: 'var(--rgr-size-radius-200)',
   },
   lg: {
-    padding: '0 var(--rgr-spacing-5, 20px)',
+    padding: '0 var(--rgr-size-space-500)',
     height: '48px',
-    fontSize: 'var(--rgr-font-size-md, 16px)',
-    borderRadius: 'var(--rgr-border-radius-md, 8px)',
+    fontSize: 'var(--rgr-typography-scale-03)',
+    borderRadius: 'var(--rgr-size-radius-200)',
   },
 };
 
 const variantStyles: Record<ButtonVariant, React.CSSProperties> = {
   primary: {
-    background: 'var(--rgr-color-brand-primary, #1a1a1a)',
-    color: 'var(--rgr-color-text-on-primary, #ffffff)',
+    background: 'var(--rgr-color-background-brand)',
+    color: 'var(--rgr-color-text-brand-on-brand)',
     border: '1px solid transparent',
   },
   secondary: {
     background: 'transparent',
-    color: 'var(--rgr-color-brand-primary, #1a1a1a)',
-    border: '1px solid var(--rgr-color-brand-primary, #1a1a1a)',
+    color: 'var(--rgr-color-text-brand)',
+    border: '1px solid var(--rgr-color-border-brand)',
   },
   ghost: {
     background: 'transparent',
-    color: 'var(--rgr-color-text-default, #1a1a1a)',
+    color: 'var(--rgr-color-text-default)',
     border: '1px solid transparent',
   },
   destructive: {
-    background: 'var(--rgr-color-semantic-error, #dc2626)',
-    color: 'var(--rgr-color-text-on-primary, #ffffff)',
+    background: 'var(--rgr-color-background-danger)',
+    color: 'var(--rgr-color-text-danger-on-danger)',
     border: '1px solid transparent',
   },
 };
@@ -73,9 +73,9 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       display: 'inline-flex',
       alignItems: 'center',
       justifyContent: 'center',
-      gap: '8px',
-      fontFamily: 'var(--rgr-font-family-sans, sans-serif)',
-      fontWeight: 'var(--rgr-font-weight-medium, 500)' as React.CSSProperties['fontWeight'],
+      gap: 'var(--rgr-size-space-200)',
+      fontFamily: 'var(--rgr-typography-family-sans), sans-serif',
+      fontWeight: 'var(--rgr-typography-weight-medium)' as React.CSSProperties['fontWeight'],
       lineHeight: 1,
       cursor: isDisabled ? 'not-allowed' : 'pointer',
       opacity: isDisabled ? 0.5 : 1,

@@ -1,0 +1,15 @@
+{
+  "tokenSetOrder": [
+    "global",
+    "Color/Marketing",
+    "Color/Default Light",
+    "Color/Default Dark",
+    "Color Primitives/Value",
+    "Typography Primitives/Default",
+    "Typography/Default",
+    "Responsive/Desktop",
+    "Responsive/Mobile",
+    "Responsive/Tablet",
+    "Size/Default"
+  ]
+}

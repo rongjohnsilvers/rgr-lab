@@ -1,0 +1,580 @@
+{
+  "size": {
+    "space": {
+      "0": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-0)"
+          }
+        },
+        "$type": "number",
+        "$value": 0
+      },
+      "100": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-100)"
+          }
+        },
+        "$type": "number",
+        "$value": 4
+      },
+      "150": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-150)"
+          }
+        },
+        "$type": "number",
+        "$value": 6
+      },
+      "200": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-200)"
+          }
+        },
+        "$type": "number",
+        "$value": 8
+      },
+      "300": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-300)"
+          }
+        },
+        "$type": "number",
+        "$value": 12
+      },
+      "400": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-400)"
+          }
+        },
+        "$type": "number",
+        "$value": 16
+      },
+      "500": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false
+        },
+        "$type": "number",
+        "$value": 20,
+        "$description": "20px spacing — fills the gap between 400 (16px) and 600 (24px). Use for component internal padding at medium density."
+      },
+      "600": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-600)"
+          }
+        },
+        "$type": "number",
+        "$value": 24
+      },
+      "800": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-800)"
+          }
+        },
+        "$type": "number",
+        "$value": 32
+      },
+      "1200": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-1200)"
+          }
+        },
+        "$type": "number",
+        "$value": 48
+      },
+      "1600": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-1600)"
+          }
+        },
+        "$type": "number",
+        "$value": 64
+      },
+      "2400": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-2400)"
+          }
+        },
+        "$type": "number",
+        "$value": 96
+      },
+      "4000": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-4000)"
+          }
+        },
+        "$type": "number",
+        "$value": 160
+      },
+      "negative-100": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-negative-100)"
+          }
+        },
+        "$type": "number",
+        "$value": -4
+      },
+      "negative-200": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-negative-200)"
+          }
+        },
+        "$type": "number",
+        "$value": -8
+      },
+      "negative-300": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-negative-300)"
+          }
+        },
+        "$type": "number",
+        "$value": -12
+      },
+      "negative-400": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-negative-400)"
+          }
+        },
+        "$type": "number",
+        "$value": -16
+      },
+      "negative-600": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-negative-600)"
+          }
+        },
+        "$type": "number",
+        "$value": -24
+      },
+      "050": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-space-050)"
+          }
+        },
+        "$type": "number",
+        "$value": 2
+      }
+    },
+    "radius": {
+      "100": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "CORNER_RADIUS"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-radius-100)"
+          }
+        },
+        "$type": "number",
+        "$value": 4
+      },
+      "200": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "CORNER_RADIUS"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-radius-200)"
+          }
+        },
+        "$type": "number",
+        "$value": 8
+      },
+      "300": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false
+        },
+        "$type": "number",
+        "$value": 12,
+        "$description": "Border radius 12px — between 200 (8px) and 400 (16px). Use for cards, dialogs, larger containers."
+      },
+      "400": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "CORNER_RADIUS"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-radius-400)"
+          }
+        },
+        "$type": "number",
+        "$value": 16
+      },
+      "full": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "CORNER_RADIUS"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-radius-full)"
+          }
+        },
+        "$type": "number",
+        "$value": 9999
+      },
+      "pill": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false
+        },
+        "$type": "number",
+        "$value": "{size.radius.full}",
+        "$description": "Semantic alias for radius/full (9999px). Use to communicate pill/stadium shape intent rather than citing the raw value. Use for badges, tags, chips, and toggle tracks."
+      }
+    },
+    "shadow": {
+      "0": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-depth-0)"
+          }
+        },
+        "$type": "number",
+        "$value": 0
+      },
+      "100": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-depth-100)"
+          }
+        },
+        "$type": "number",
+        "$value": 4
+      },
+      "200": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-depth-200)"
+          }
+        },
+        "$type": "number",
+        "$value": 8
+      },
+      "400": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-depth-400)"
+          }
+        },
+        "$type": "number",
+        "$value": 16
+      },
+      "800": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-depth-800)"
+          }
+        },
+        "$type": "number",
+        "$value": 32
+      },
+      "1200": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-depth-1200)"
+          }
+        },
+        "$type": "number",
+        "$value": 48
+      },
+      "025": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-depth-025)"
+          }
+        },
+        "$type": "number",
+        "$value": 1
+      },
+      "negative-025": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-depth-negative-025)"
+          }
+        },
+        "$type": "number",
+        "$value": -1
+      },
+      "negative-100": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-depth-negative-100)"
+          }
+        },
+        "$type": "number",
+        "$value": -4
+      },
+      "negative-200": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-depth-negative-200)"
+          }
+        },
+        "$type": "number",
+        "$value": -8
+      },
+      "negative-400": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-depth-negative-400)"
+          }
+        },
+        "$type": "number",
+        "$value": -16
+      },
+      "negative-800": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-depth-negative-800)"
+          }
+        },
+        "$type": "number",
+        "$value": -32
+      },
+      "negative-1200": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-depth-negative-1200)"
+          }
+        },
+        "$type": "number",
+        "$value": -48
+      },
+      "blur-100": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-blur-100)"
+          }
+        },
+        "$type": "number",
+        "$value": 4
+      }
+    },
+    "stroke": {
+      "border": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-stroke-border)"
+          }
+        },
+        "$type": "number",
+        "$value": 1
+      },
+      "focus-ring": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-stroke-focus-ring)"
+          }
+        },
+        "$type": "number",
+        "$value": 2
+      }
+    },
+    "icon": {
+      "small": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-icon-small)"
+          }
+        },
+        "$type": "number",
+        "$value": 24
+      },
+      "medium": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-icon-medium)"
+          }
+        },
+        "$type": "number",
+        "$value": 32
+      },
+      "large": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": false,
+          "com.figma.codeSyntax": {
+            "Web": "var(--sds-size-icon-large)"
+          }
+        },
+        "$type": "number",
+        "$value": 40
+      }
+    }
+  }
+}
